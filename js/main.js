@@ -155,6 +155,24 @@
 				sub('PostgreSQL · Oracle DB · MySQL · MongoDB · Redis · Firebase · Docker · AWS · Git · Postman · JMeter · DSA'),
 			],
 			projects: () => [
+				key('MovieNotify') + sub('full stack'),
+				sub(
+					'Telegram and phone-call alerts when tickets open on District and BookMyShow. ' +
+						link('https://notify.sabari.dev', 'live') + ' · ' +
+						link(GH + '/movienotify-backend', 'source'),
+				),
+				key('Bill Generator') + sub('web app'),
+				sub(
+					'Restaurant bills and receipts, downloaded as PDF. ' +
+						link('https://bills.sabari.dev', 'live') + ' · ' +
+						link(GH + '/bill-generator', 'source'),
+				),
+				key('Resume Builder') + sub('web app'),
+				sub(
+					'Fully static resume builder: edit, preview, download as PDF. ' +
+						link('https://resume.sabari.dev', 'live') + ' · ' +
+						link(GH + '/resume-static', 'source'),
+				),
 				key('CodeBridge') + sub('full stack'),
 				sub(
 					'MERN community platform for real time peer collaboration. ' +
