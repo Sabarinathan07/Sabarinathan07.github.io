@@ -56,6 +56,9 @@
 	--banking-gradient: linear-gradient(135deg, #101a2e, #22304f);
 	--dashboard-gradient: linear-gradient(135deg, #2e2205, #4a3a10);
 	--infits-gradient: linear-gradient(135deg, #2e1405, #4a2a12);
+	--notify-gradient: linear-gradient(135deg, #2a0a14, #4a1626);
+	--bills-gradient: linear-gradient(135deg, #062a24, #0f453c);
+	--resume-gradient: linear-gradient(135deg, #14142e, #2a2a52);
 }
 
 html.light-theme {
@@ -85,6 +88,9 @@ html.light-theme {
 	--banking-gradient: linear-gradient(135deg, #e0e7ff, #c7d2fe);
 	--dashboard-gradient: linear-gradient(135deg, #fef3c7, #fde68a);
 	--infits-gradient: linear-gradient(135deg, #ffedd5, #fed7aa);
+	--notify-gradient: linear-gradient(135deg, #ffe4e6, #fecdd3);
+	--bills-gradient: linear-gradient(135deg, #d1fae5, #a7f3d0);
+	--resume-gradient: linear-gradient(135deg, #ede9fe, #ddd6fe);
 }
 /* On the off-white band, tiles go pure white in light mode */
 html.light-theme .band-alt {
