@@ -20,10 +20,10 @@
 		});
 	}
 
-	/* ---------- Accent palette (easter egg: terminal `accent` only) ---------- */
-	const ACCENTS = ['cyan', 'blue', 'violet', 'green', 'amber'];
+	/* ---------- Accent palette (terminal `accent` command) ---------- */
+	const ACCENTS = ['blue', 'cyan', 'violet', 'green', 'amber'];
 	function currentAccent() {
-		return ACCENTS.find((n) => html.classList.contains('accent-' + n)) || 'cyan';
+		return ACCENTS.find((n) => html.classList.contains('accent-' + n)) || 'blue';
 	}
 	function setAccent(name) {
 		if (!ACCENTS.includes(name)) return false;
@@ -302,6 +302,7 @@
 			cat: 'print a file — cat about.md',
 			open: 'jump to a section — open projects',
 			theme: 'toggle light / dark',
+			accent: 'change the accent color — accent violet',
 			date: "today's date",
 			echo: 'say something back',
 			clear: 'clear the screen',

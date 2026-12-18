@@ -146,8 +146,8 @@
 				if (localStorage.getItem('theme') === 'light') {
 					r.classList.add('light-theme');
 				}
-				var a = localStorage.getItem('accent') || 'cyan';
-				if (!/^[a-z]+$/.test(a)) a = 'cyan';
+				var a = localStorage.getItem('accent') || 'blue';
+				if (!/^[a-z]+$/.test(a)) a = 'blue';
 				r.classList.add('accent-' + a);
 			} catch (e) {}
 		</script>

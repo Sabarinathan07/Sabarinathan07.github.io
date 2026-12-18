@@ -100,13 +100,12 @@ html.light-theme .band-alt {
 
 /* =========================================================
    ACCENT PALETTES
-   Cyan is the default. The others are an easter egg: the
-   terminal's hidden `accent` command is the only way to
-   reach them, and the choice is saved in localStorage.
+   Blue is the default. The terminal's `accent` command
+   switches between them, and the choice is saved in
+   localStorage.
    --term-accent stays bright in both modes: the terminal
    window is always dark.
    ========================================================= */
-:root,
 html.accent-cyan {
 	--accent: #2dd4bf;
 	--accent-hover: #6ee7d7;
@@ -116,6 +115,7 @@ html.accent-cyan {
 	--term-glow: rgba(45, 212, 191, 0.16);
 	--gradient-display: linear-gradient(90deg, #2dd4bf 0%, #99f6e4 45%, #f5f5f7 100%);
 }
+:root,
 html.accent-blue {
 	--accent: #2997ff;
 	--accent-hover: #59aeff;
@@ -153,7 +153,6 @@ html.accent-amber {
 	--gradient-display: linear-gradient(90deg, #ff9f0a 0%, #ffd08a 45%, #f5f5f7 100%);
 }
 
-html.light-theme,
 html.light-theme.accent-cyan {
 	--accent: #0d7f76;
 	--accent-hover: #109c90;
@@ -161,6 +160,7 @@ html.light-theme.accent-cyan {
 	--on-accent: #ffffff;
 	--gradient-display: linear-gradient(90deg, #0d7f76 0%, #2dd4bf 45%, #1d1d1f 100%);
 }
+html.light-theme,
 html.light-theme.accent-blue {
 	--accent: #0066cc;
 	--accent-hover: #0071e3;

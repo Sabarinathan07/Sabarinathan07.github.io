@@ -94,8 +94,8 @@
 				if (localStorage.getItem('theme') === 'light') {
 					r.classList.add('light-theme');
 				}
-				var a = localStorage.getItem('accent') || 'cyan';
-				if (!/^[a-z]+$/.test(a)) a = 'cyan';
+				var a = localStorage.getItem('accent') || 'blue';
+				if (!/^[a-z]+$/.test(a)) a = 'blue';
 				r.classList.add('accent-' + a);
 			} catch (e) {}
 		</script>
@@ -137,13 +137,13 @@
 			}
 
 			/* Accent palettes — shared with the portfolio via localStorage */
-			:root,
 			html.accent-cyan {
 				--accent: #2dd4bf;
 				--accent-rgb: 45, 212, 191;
 				--accent-hover: #6ee7d7;
 				--on-accent: #032420;
 			}
+			:root,
 			html.accent-blue {
 				--accent: #2997ff;
 				--accent-rgb: 41, 151, 255;
@@ -168,13 +168,13 @@
 				--accent-hover: #ffb84d;
 				--on-accent: #241300;
 			}
-			html.light-theme,
 			html.light-theme.accent-cyan {
 				--accent: #0d7f76;
 				--accent-rgb: 13, 127, 118;
 				--accent-hover: #109c90;
 				--on-accent: #ffffff;
 			}
+			html.light-theme,
 			html.light-theme.accent-blue {
 				--accent: #0066cc;
 				--accent-rgb: 0, 102, 204;
