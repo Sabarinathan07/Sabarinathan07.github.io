@@ -396,17 +396,17 @@
 								class="editor-tab"
 								id="tab-about"
 								role="tab"
-								aria-selected="true"
-								aria-controls="pane-about">
+								aria-selected="false"
+								aria-controls="pane-about"
+								tabindex="-1">
 								about.md
 							</button>
 							<button
 								class="editor-tab"
 								id="tab-profile"
 								role="tab"
-								aria-selected="false"
-								aria-controls="pane-profile"
-								tabindex="-1">
+								aria-selected="true"
+								aria-controls="pane-profile">
 								profile.json
 							</button>
 						</div>
@@ -416,7 +416,8 @@
 							class="editor-pane editor-md"
 							id="pane-about"
 							role="tabpanel"
-							aria-labelledby="tab-about">
+							aria-labelledby="tab-about"
+							hidden>
 							<p class="about-text word-reveal" data-line="1">
 								I'm <strong>Sabarinathan Ragunathan</strong>, a Software Development
 								Engineer at <strong>M2P Fintech</strong> in Chennai. I build
@@ -439,8 +440,7 @@
 							class="editor-pane editor-json"
 							id="pane-profile"
 							role="tabpanel"
-							aria-labelledby="tab-profile"
-							hidden>
+							aria-labelledby="tab-profile">
 							<img
 								class="avatar"
 								src="assets/sabari.jpg"
