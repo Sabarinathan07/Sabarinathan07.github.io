@@ -304,7 +304,7 @@
 
 			/* Resume Container */
 			.resume-container {
-				max-width: 800px;
+				max-width: 880px;
 				margin: 0 auto;
 				background: var(--bg-card);
 				border: 1px solid var(--border);
@@ -349,6 +349,11 @@
 				gap: 4px;
 			}
 
+			.contact-info .icon {
+				display: inline-block;
+				margin-right: 10px;
+			}
+
 			.contact-info a {
 				color: var(--text-dim);
 				text-decoration: none;
@@ -362,13 +367,19 @@
 			/* Layout Grid */
 			.resume-grid {
 				display: grid;
-				grid-template-columns: 2fr 1fr;
+				grid-template-columns: minmax(0, 1.82fr) minmax(0, 1fr);
 				gap: 32px;
 			}
 
 			/* Sections */
 			section {
 				margin-bottom: 24px;
+			}
+
+			.resume-grid section:last-child,
+			.project-item:last-child,
+			.edu-item:last-child {
+				margin-bottom: 0;
 			}
 
 			.section-title {
@@ -463,16 +474,17 @@
 			.skills-container {
 				display: flex;
 				flex-direction: column;
-				gap: 14px;
+				gap: 16px;
 			}
 
 			.skill-group-title {
-				font-size: 0.8rem;
+				font-size: 0.75rem;
+				font-weight: 700;
 				font-family: var(--font-body);
 				color: var(--text);
 				text-transform: uppercase;
 				letter-spacing: 0.05em;
-				margin-bottom: 6px;
+				margin-bottom: 8px;
 			}
 
 			.skill-tags {
@@ -483,7 +495,7 @@
 
 			.skill-tag {
 				font-size: 0.75rem;
-				padding: 4px 8px;
+				padding: 4px 7px;
 				background: var(--bg-elevated);
 				border: 1px solid var(--border);
 				border-radius: 4px;
@@ -529,7 +541,7 @@
 			}
 
 			.project-item h3 a {
-				font-size: 0.68rem;
+				font-size: 0.75rem;
 				font-family: var(--font-body);
 				color: var(--accent);
 				font-weight: 400;
@@ -545,7 +557,7 @@
 
 			/* Earlier internships, one line under Experience */
 			.other-exp {
-				font-size: 0.8rem;
+				font-size: 0.76rem;
 				color: var(--text-dim);
 				margin-top: 18px;
 			}
@@ -622,6 +634,10 @@
 					flex: 0 0 auto !important;
 				}
 
+				.contact-info .icon {
+					margin-right: 6px !important;
+				}
+
 				.resume-grid {
 					display: grid !important;
 					grid-template-columns: 1.82fr 1fr !important;
@@ -689,7 +705,7 @@
 				}
 
 				.skill-group-title {
-					font-size: 8.5pt !important;
+					font-size: 8.2pt !important;
 					margin-bottom: 5px !important;
 				}
 
@@ -761,7 +777,7 @@
 			}
 
 			/* Responsive */
-			@media screen and (max-width: 768px) {
+			@media screen and (max-width: 860px) {
 				.resume-grid {
 					grid-template-columns: 1fr;
 					gap: 24px;
@@ -821,7 +837,7 @@
 						<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
 					</svg>
 				</button>
-				<a class="btn" href="resume.pdf?v=20261228b" download id="downloadBtn" aria-label="Download PDF">
+				<a class="btn" href="resume.pdf?v=20261228c" download id="downloadBtn" aria-label="Download PDF">
 					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12" /><path d="M7 10l5 5 5-5" /><path d="M4 19h16" /></svg>
 					<span class="btn-text">Download PDF</span>
 				</a>
@@ -845,40 +861,27 @@
 					<div class="title">Software Development Engineer</div>
 				</div>
 				<div class="contact-info">
-					<div>📍 Chennai, Tamil Nadu, India</div>
+					<div><span class="icon" aria-hidden="true">📍</span>Chennai, Tamil Nadu, India</div>
 					<div>
-						📞
-						<a href="tel:+919444357818">+91 9444357818</a>
+						<span class="icon" aria-hidden="true">📞</span><a href="tel:+919444357818">+91 9444357818</a>
 					</div>
 					<div>
-						✉️
-						<a href="mailto:r.sabarinathan02@gmail.com">
-							r.sabarinathan02@gmail.com
-						</a>
+						<span class="icon" aria-hidden="true">✉️</span><a href="mailto:r.sabarinathan02@gmail.com">r.sabarinathan02@gmail.com</a>
 					</div>
 					<div>
-						🔗
-						<a
+						<span class="icon" aria-hidden="true">🔗</span><a
 							href="https://www.linkedin.com/in/Sabarinathan07/"
-							target="_blank">
-							linkedin.com/in/Sabarinathan07
-						</a>
+							target="_blank">linkedin.com/in/Sabarinathan07</a>
 					</div>
 					<div>
-						💻
-						<a
+						<span class="icon" aria-hidden="true">💻</span><a
 							href="https://github.com/Sabarinathan07/"
-							target="_blank">
-							github.com/Sabarinathan07
-						</a>
+							target="_blank">github.com/Sabarinathan07</a>
 					</div>
 					<div>
-						🌐
-						<a
+						<span class="icon" aria-hidden="true">🌐</span><a
 							href="https://sabari.dev"
-							target="_blank">
-							sabari.dev
-						</a>
+							target="_blank">sabari.dev</a>
 					</div>
 				</div>
 			</header>
@@ -1063,7 +1066,7 @@
 
 						<div class="project-item">
 							<h3>validator.js <a href="https://github.com/validatorjs/validator.js/pull/2333" target="_blank" rel="noopener">Merged PR ↗</a></h3>
-							<p>Added Singapore license plate validation to this library (23k+ GitHub stars).</p>
+							<p>Contributed to this validation library, which has 23k+ GitHub stars.</p>
 						</div>
 					</section>
 
