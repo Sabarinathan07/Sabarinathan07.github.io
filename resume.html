@@ -541,39 +541,15 @@
 				margin-top: 4px;
 			}
 
-			/* Mini Timeline for Internships */
-			.mini-timeline {
-				display: flex;
-				flex-direction: column;
-				gap: 12px;
-			}
-
-			.mini-item {
-				display: flex;
-				justify-content: space-between;
-				align-items: flex-start;
-				font-size: 0.7rem;
-			}
-
-			.mini-item-left {
-				display: flex;
-				flex-direction: column;
-				gap: 2px;
-			}
-
-			.mini-item-left strong {
-				color: var(--text);
-			}
-
-			.mini-item-left span {
+			/* Earlier internships, one line under Experience */
+			.other-exp {
+				font-size: 0.8rem;
 				color: var(--text-dim);
-				font-size: 0.75rem;
+				margin-top: 18px;
 			}
 
-			.mini-item-date {
-				color: var(--text-muted);
-				font-family: var(--font-body);
-				font-size: 0.72rem;
+			.other-exp strong {
+				color: var(--text);
 			}
 
 			/* Print Specific Styles */
@@ -651,11 +627,11 @@
 				}
 
 				.grid-left section {
-					margin-bottom: 28px !important;
+					margin-bottom: 22px !important;
 				}
 
 				.grid-right section {
-					margin-bottom: 16px !important;
+					margin-bottom: 26px !important;
 				}
 
 				.section-title {
@@ -678,7 +654,7 @@
 				}
 
 				.timeline-item {
-					margin-bottom: 20px !important;
+					margin-bottom: 15px !important;
 				}
 
 				.company-info h3 {
@@ -696,7 +672,7 @@
 				.exp-list li {
 					position: static !important;
 					font-size: 8.8pt !important;
-					margin-bottom: 7px !important;
+					margin-bottom: 6px !important;
 					line-height: 1.4 !important;
 				}
 
@@ -718,7 +694,7 @@
 				/* The skills list matches the portfolio exactly (32 chips), so the
 				   right-hand column has to stay compact to keep this on one A4 page. */
 				.skills-container {
-					gap: 8px !important;
+					gap: 10px !important;
 				}
 
 				.skill-tags {
@@ -734,7 +710,7 @@
 				}
 
 				.project-item {
-					margin-bottom: 10px !important;
+					margin-bottom: 18px !important;
 				}
 
 				.project-item h3 {
@@ -747,7 +723,7 @@
 
 				.project-item p {
 					font-size: 8.5pt !important;
-					line-height: 1.32 !important;
+					line-height: 1.4 !important;
 				}
 
 				.edu-item {
@@ -766,20 +742,9 @@
 					font-size: 8pt !important;
 				}
 
-				.mini-timeline {
-					gap: 8px !important;
-				}
-
-				.mini-item {
-					font-size: 8.2pt !important;
-				}
-
-				.mini-item-left span {
-					font-size: 7.8pt !important;
-				}
-
-				.mini-item-date {
-					font-size: 7.2pt !important;
+				.other-exp {
+					font-size: 7.9pt !important;
+					margin-top: 14px !important;
 				}
 
 				a {
@@ -987,6 +952,9 @@
 								<li>Introduced end-to-end integration tests with <strong>Jest</strong> and built an activity log of user actions.</li>
 							</ul>
 						</div>
+
+						<!-- Prior internships -->
+						<p class="other-exp"><strong>Web internships:</strong> Analysed.in (Dec 22–Mar 23), Suvidha Foundation (Nov–Dec 22)</p>
 					</section>
 
 					<!-- Education -->
@@ -1068,49 +1036,20 @@
 
 						<div class="project-item">
 							<h3>Zuke <a href="https://zuke.in" target="_blank" rel="noopener">zuke.in ↗</a></h3>
-							<p>Instagram automation and scheduling. Main contributor to its sign-in, billing and messaging services. Node.js, TypeScript.</p>
+							<p>Instagram automation and social scheduling, live on web, iOS and Android. Main contributor to its sign-in, billing and messaging services. Node.js, TypeScript, PostgreSQL.</p>
 						</div>
 
 						<div class="project-item">
-							<h3>Secure</h3>
-							<p>Data loss prevention platform. Built its SAML, OIDC and passkey sign-in, and SCIM user sync. Node.js, TypeScript.</p>
+							<h3>CodeBridge <a href="https://codebridge.sabari.dev" target="_blank" rel="noopener">Live ↗</a></h3>
+							<p>Community site where developers create profiles, share posts and find people building similar things. React, Node.js, Express, MongoDB.</p>
 						</div>
 
 						<div class="project-item">
 							<h3>MovieNotify <a href="https://notify.sabari.dev" target="_blank" rel="noopener">notify.sabari.dev ↗</a></h3>
-							<p>Phone call alerts for movie tickets. Go, Next.js, Flutter, PostgreSQL.</p>
-						</div>
-
-						<div class="project-item">
-							<h3>ShopManager <a href="https://github.com/Sabarinathan07/ShopManager" target="_blank" rel="noopener">GitHub ↗</a></h3>
-							<p>Backend for shop stock, orders and teams. NestJS, PostgreSQL, Redis.</p>
+							<p>Calls you when movie tickets open or seats come back. Go, Next.js, Flutter, PostgreSQL.</p>
 						</div>
 					</section>
 
-					<!-- Prior Internships -->
-					<section>
-						<h2 class="section-title">Other Experience</h2>
-						<div class="mini-timeline">
-							<div class="mini-item">
-								<div class="mini-item-left">
-									<strong>Analysed.in</strong>
-									<span>Web Intern</span>
-								</div>
-								<div class="mini-item-date">
-									Dec 22 — Mar 23
-								</div>
-							</div>
-							<div class="mini-item">
-								<div class="mini-item-left">
-									<strong>Suvidha Foundation</strong>
-									<span>Web Intern</span>
-								</div>
-								<div class="mini-item-date">
-									Nov 22 — Dec 22
-								</div>
-							</div>
-						</div>
-					</section>
 				</div>
 			</div>
 		</main>
