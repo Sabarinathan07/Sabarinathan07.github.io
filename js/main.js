@@ -155,11 +155,17 @@
 				sub('PostgreSQL · Oracle DB · MySQL · MongoDB · Redis · Firebase · Docker · AWS · Git · Postman · JMeter · DSA'),
 			],
 			projects: () => [
+				key('Zuke') + sub('product, private code'),
+				sub(
+					'Instagram automation and social scheduling. ' +
+						link('https://zuke.in', 'live'),
+				),
+				key('Secure') + sub('security, private code'),
+				sub('Data loss prevention platform: SAML, OIDC, passkeys, SCIM, devices.'),
 				key('MovieNotify') + sub('full stack'),
 				sub(
 					'Telegram and phone-call alerts when tickets open on District and BookMyShow. ' +
-						link('https://notify.sabari.dev', 'live') + ' · ' +
-						link(GH + '/movienotify-backend', 'source'),
+						link('https://notify.sabari.dev', 'live'),
 				),
 				key('Bill Generator') + sub('web app'),
 				sub(
@@ -175,7 +181,8 @@
 				),
 				key('CodeBridge') + sub('full stack'),
 				sub(
-					'MERN community platform for real time peer collaboration. ' +
+					'MERN developer community: profiles, posts and comments. ' +
+						link('https://codebridge.sabari.dev', 'live') + ' · ' +
 						link(GH + '/CodeBridge', 'source'),
 				),
 				key('KwizzChamp') + sub('web app'),
@@ -191,12 +198,12 @@
 				key('AutoReply - Gmail API') + sub('backend'),
 				sub(
 					'Node.js mailbox automation on the Google APIs. ' +
-						link(GH + '-Gmail', 'source'),
+						link(GH + '/AutoReply-Gmail', 'source'),
 				),
 				key('Infits') + sub('real time'),
 				sub(
 					'WebRTC and Socket.io chat and video in a React fitness tracker. ' +
-						link('https://github.com/analysed12/Infits_Web_App', 'source'),
+						link('https://github.com/analysed12/Infits_Web_App/tree/Linking_branch_sabari', 'source'),
 				),
 				key('ShopManager') + sub('backend'),
 				sub(
@@ -283,7 +290,6 @@
 			'skills',
 			'projects',
 			'education',
-			'testimonials',
 			'contact',
 		];
 		const COMMANDS = {

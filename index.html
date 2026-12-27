@@ -156,7 +156,7 @@
 		<link
 			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
 			rel="stylesheet" />
-		<link rel="stylesheet" href="css/styles.css" />
+		<link rel="stylesheet" href="css/styles.css?v=20261227" />
 	</head>
 	<body>
 		<!-- ===== GLOBAL NAV ===== -->
@@ -514,8 +514,7 @@
 						<h4>Clean Code Advocate</h4>
 						<p>
 							Readable, tested, maintainable. Not a nice-to-have, the
-							baseline. A 95% code review approval rate says my teammates
-							agree.
+							baseline.
 						</p>
 					</div>
 					<div class="tile tile-feature reveal reveal-delay-3">
@@ -548,6 +547,15 @@
 							<h4>M2P Fintech — Chennai, Tamil Nadu</h4>
 						</div>
 						<ul class="exp-list">
+							<li>
+								Migrated the full
+								<strong>Apache Fineract provider module</strong> that the
+								company's lending application is built on.
+							</li>
+							<li>
+								Helped cut <strong>Flyway</strong> database migration time at
+								startup from <strong>8 minutes to 1 minute</strong>.
+							</li>
 							<li>
 								Build and extend core <strong>lending modules</strong>
 								across <strong>LOS, LMS, CMS, BNPL and Credit Line</strong>
@@ -599,9 +607,7 @@
 							</li>
 							<li>
 								Shipped frontend features in
-								<strong>React and TypeScript</strong> end to end,
-								improving <strong>product quality and user experience by
-								25%</strong>.
+								<strong>React and TypeScript</strong> end to end.
 							</li>
 							<li>
 								Added <strong>real time observability</strong> and load
@@ -612,9 +618,6 @@
 								Delivered key <strong>product features</strong> on tight
 								deadlines, working directly with
 								<strong>leadership</strong> with minimal supervision.
-							</li>
-							<li>
-								Held a <strong>95% code review approval rate</strong>.
 							</li>
 						</ul>
 					</article>
@@ -635,9 +638,8 @@
 							</li>
 							<li>
 								Introduced
-								<strong>end-to-end integration tests with Jest</strong>,
-								cutting production issues by <strong>50%</strong>, and
-								built an <strong>activity log</strong> for user actions.
+								<strong>end-to-end integration tests with Jest</strong>
+								and built an <strong>activity log</strong> for user actions.
 							</li>
 						</ul>
 					</article>
@@ -748,7 +750,7 @@
 					<div class="section-label">Featured Work</div>
 					<h2 class="section-title">Things I've built</h2>
 					<p class="section-subtitle">
-						Side projects and experiments, from Go services to Android
+						Products, side projects and experiments, from Go services to Android
 						apps.
 					</p>
 				</div>
@@ -756,6 +758,60 @@
 
 			<div class="gallery-wrap">
 				<div class="gallery" id="projectGallery" tabindex="0" aria-label="Projects">
+					<article class="project-card reveal">
+						<div class="project-visual" style="background:var(--zuke-gradient)">
+							<div class="app-icon app-icon-lg">⚡</div>
+						</div>
+						<div class="project-body">
+							<div class="project-category">Product · Private code</div>
+							<h3>Zuke</h3>
+							<p>
+								Instagram automation and social scheduling, live on web, iOS
+								and Android. Main contributor to its sign-in, billing and
+								Instagram messaging services.
+							</p>
+							<div class="project-tags">
+								<span class="project-tag">TypeScript</span>
+								<span class="project-tag">Node.js</span>
+								<span class="project-tag">PostgreSQL</span>
+								<span class="project-tag">Docker</span>
+								<span class="project-tag">Next.js</span>
+							</div>
+						<div class="project-links">
+								<a
+									href="https://zuke.in"
+									target="_blank"
+									rel="noopener"
+									class="project-link">
+									<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+										<circle cx="12" cy="12" r="10" /><path d="M2 12h20M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20" />
+									</svg>
+									zuke.in
+								</a>
+							</div>
+						</div>
+					</article>
+					<article class="project-card reveal reveal-delay-1">
+						<div class="project-visual" style="background:var(--secure-gradient)">
+							<div class="app-icon app-icon-lg">🛡️</div>
+						</div>
+						<div class="project-body">
+							<div class="project-category">Security · Private code</div>
+							<h3>Secure</h3>
+							<p>
+								Data loss prevention platform. Built its sign-in (SAML, OIDC,
+								passkeys, one-time codes), SCIM user sync and device
+								management APIs.
+							</p>
+							<div class="project-tags">
+								<span class="project-tag">TypeScript</span>
+								<span class="project-tag">Node.js</span>
+								<span class="project-tag">TypeORM</span>
+								<span class="project-tag">SAML</span>
+								<span class="project-tag">OIDC</span>
+							</div>
+						</div>
+					</article>
 					<article class="project-card reveal">
 						<div class="project-visual" style="background:var(--notify-gradient)">
 							<div class="app-icon app-icon-lg">🎟️</div>
@@ -784,16 +840,6 @@
 										<circle cx="12" cy="12" r="10" /><path d="M2 12h20M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20" />
 									</svg>
 									notify.sabari.dev
-								</a>
-								<a
-									href="https://github.com/Sabarinathan07/movienotify-backend"
-									target="_blank"
-									rel="noopener"
-									class="project-link">
-									<svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-										<path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23A11.5 11.5 0 0112 6.8c1.02 0 2.05.14 3.01.41 2.3-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.93.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0024 12c0-6.63-5.37-12-12-12z" />
-									</svg>
-									Source Code
 								</a>
 							</div>
 						</div>
@@ -890,7 +936,8 @@
 							<h3>CodeBridge</h3>
 							<p>
 								A community for developers to find the people building
-								the same things. MERN stack, real time collaboration.
+								the same things. Profiles, posts
+								and comments on the MERN stack.
 							</p>
 							<div class="project-tags">
 								<span class="project-tag">MongoDB</span>
@@ -899,6 +946,16 @@
 								<span class="project-tag">Node.js</span>
 							</div>
 							<div class="project-links">
+								<a
+									href="https://codebridge.sabari.dev"
+									target="_blank"
+									rel="noopener"
+									class="project-link">
+									<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+										<circle cx="12" cy="12" r="10" /><path d="M2 12h20M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20" />
+									</svg>
+									codebridge.sabari.dev
+								</a>
 								<a
 									href="https://github.com/Sabarinathan07/CodeBridge"
 									target="_blank"
@@ -1025,7 +1082,7 @@
 							</div>
 							<div class="project-links">
 								<a
-									href="https://github.com/analysed12/Infits_Web_App"
+									href="https://github.com/analysed12/Infits_Web_App/tree/Linking_branch_sabari"
 									target="_blank"
 									rel="noopener"
 									class="project-link">
@@ -1198,64 +1255,6 @@
 			</div>
 		</section>
 
-		<!-- ===== TESTIMONIALS ===== -->
-		<section id="testimonials">
-			<div class="container">
-				<div class="section-header reveal">
-					<div class="section-label">Kind words</div>
-					<h2 class="section-title">What peers say</h2>
-				</div>
-				<div class="testimonials-grid">
-					<div class="tile testimonial-card reveal">
-						<div class="quote" aria-hidden="true">"</div>
-						<p>
-							Sabari is a quick learner and a reliable team player. His
-							backend engineering skills are impressive, and he
-							consistently delivers clean, well tested code.
-						</p>
-						<div class="testimonial-author">
-							<div class="avatar">EHQ</div>
-							<div class="info">
-								<h5>Engineering Team</h5>
-								<span>EventHQ</span>
-							</div>
-						</div>
-					</div>
-					<div class="tile testimonial-card reveal reveal-delay-1">
-						<div class="quote" aria-hidden="true">"</div>
-						<p>
-							Sabari takes full ownership of his modules and delivers
-							consistently. His ability to debug production issues
-							quickly and mentor interns shows real engineering
-							maturity.
-						</p>
-						<div class="testimonial-author">
-							<div class="avatar">M2P</div>
-							<div class="info">
-								<h5>Engineering Team</h5>
-								<span>M2P Fintech</span>
-							</div>
-						</div>
-					</div>
-					<div class="tile testimonial-card reveal reveal-delay-2">
-						<div class="quote" aria-hidden="true">"</div>
-						<p>
-							Sabari brought real engineering rigor to our open source
-							projects. His MERN stack contributions were clean, well
-							documented, and production ready.
-						</p>
-						<div class="testimonial-author">
-							<div class="avatar">GDG</div>
-							<div class="info">
-								<h5>Maintainers</h5>
-								<span>GDSC 2022</span>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
-
 		<!-- ===== CONTACT ===== -->
 		<section id="contact" class="band-alt">
 			<div class="container">
@@ -1401,6 +1400,6 @@
 				</div>
 			</div>
 		</footer>
-		<script src="js/main.js"></script>
+		<script src="js/main.js?v=20261227"></script>
 	</body>
 </html>
