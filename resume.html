@@ -839,6 +839,9 @@
 				.summary-text, .exp-list li, .project-item p, .skill-line { font-size: 10pt !important; line-height: 1.32 !important; }
 				.summary-text { margin-bottom: 0 !important; }
 				.exp-list li { margin-bottom: 2px !important; }
+				/* Unpositioned bullets keep the PDF's text in reading order for screening software. */
+				.exp-list li { position: static !important; }
+				.exp-list li::before { position: static !important; display: inline-block; width: 14px; margin-left: -14px; }
 				.timeline-item { margin-bottom: 7px !important; }
 				.timeline-header { margin-bottom: 2px !important; }
 				.timeline-header h3, .project-item h3 { font-size: 10.5pt !important; }
@@ -922,12 +925,11 @@
 						</div>
 					</div>
 					<ul class="exp-list">
-						<li>Migrated the full Apache Fineract provider module that the company's lending application is built on.</li>
+						<li>Migrated the Apache Fineract provider module behind the company's lending application to be database agnostic, so it now supports Oracle DB too.</li>
 						<li>Helped cut database migration (Flyway) time at application startup from 8 minutes to 1 minute.</li>
 						<li>Built CMS features from scratch and extend LOS, LMS, BNPL and Credit Line modules in Spring Boot.</li>
-						<li>Owned the migration and tuning of critical SQL queries to Oracle DB for a key client.</li>
 						<li>Trace high-impact production issues to their root cause and ship permanent fixes.</li>
-						<li>Deliver features end to end, from secure Java APIs to React screens, and help hire and mentor interns.</li>
+						<li>Help hire and mentor interns.</li>
 					</ul>
 				</div>
 				<div class="timeline-item">
