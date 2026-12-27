@@ -17,5 +17,5 @@
   Cache-Control: public, max-age=86400, must-revalidate
 
 /resume.pdf
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=0, must-revalidate
   Content-Disposition: inline; filename="Sabarinathan-Ragunathan-Resume.pdf"
