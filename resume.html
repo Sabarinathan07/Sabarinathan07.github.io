@@ -525,13 +525,15 @@
 				display: flex;
 				justify-content: space-between;
 				align-items: center;
+				gap: 8px;
 			}
 
 			.project-item h3 a {
-				font-size: 0.75rem;
+				font-size: 0.68rem;
 				font-family: var(--font-body);
 				color: var(--accent);
 				font-weight: 400;
+				white-space: nowrap;
 			}
 
 			.project-item p {
@@ -631,7 +633,7 @@
 				}
 
 				.grid-right section {
-					margin-bottom: 26px !important;
+					margin-bottom: 20px !important;
 				}
 
 				.section-title {
@@ -710,7 +712,12 @@
 				}
 
 				.project-item {
-					margin-bottom: 18px !important;
+					margin-bottom: 12px !important;
+				}
+
+				.resume-grid section:last-child,
+				.project-item:last-child {
+					margin-bottom: 0 !important;
 				}
 
 				.project-item h3 {
@@ -814,7 +821,7 @@
 						<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
 					</svg>
 				</button>
-				<a class="btn" href="resume.pdf?v=20261228" download id="downloadBtn" aria-label="Download PDF">
+				<a class="btn" href="resume.pdf?v=20261228b" download id="downloadBtn" aria-label="Download PDF">
 					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12" /><path d="M7 10l5 5 5-5" /><path d="M4 19h16" /></svg>
 					<span class="btn-text">Download PDF</span>
 				</a>
@@ -1040,13 +1047,23 @@
 						</div>
 
 						<div class="project-item">
-							<h3>CodeBridge <a href="https://codebridge.sabari.dev" target="_blank" rel="noopener">Live ↗</a></h3>
+							<h3>CodeBridge <a href="https://codebridge.sabari.dev" target="_blank" rel="noopener">codebridge.sabari.dev ↗</a></h3>
 							<p>Community site where developers create profiles, share posts and find people building similar things. React, Node.js, Express, MongoDB.</p>
 						</div>
 
 						<div class="project-item">
 							<h3>MovieNotify <a href="https://notify.sabari.dev" target="_blank" rel="noopener">notify.sabari.dev ↗</a></h3>
 							<p>Calls you when movie tickets open or seats come back. Go, Next.js, Flutter, PostgreSQL.</p>
+						</div>
+					</section>
+
+					<!-- Open source -->
+					<section>
+						<h2 class="section-title">Open Source</h2>
+
+						<div class="project-item">
+							<h3>validator.js <a href="https://github.com/validatorjs/validator.js/pull/2333" target="_blank" rel="noopener">Merged PR ↗</a></h3>
+							<p>Added Singapore license plate validation to this library (23k+ GitHub stars).</p>
 						</div>
 					</section>
 
