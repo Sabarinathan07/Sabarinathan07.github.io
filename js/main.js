@@ -233,7 +233,7 @@
 				sub('Software Development Engineer · EventHQ, Bengaluru'),
 				key('Jan 2024 — Jun 2024'),
 				sub('Engineering Intern · EventHQ, Bengaluru'),
-				key('Dec 2022 — Mar 2023'),
+				key('Dec 2022 — Apr 2023'),
 				sub('Web Development Intern · Analysed.in'),
 				key('Nov 2022 — Dec 2022'),
 				sub('Web Development Intern · Suvidha Foundation'),
@@ -423,7 +423,7 @@
 				}
 				case 'resume':
 					print('opening ' + link('/resume', 'sabari.dev/resume') + '…');
-					print(sub('or grab the ' + link('resume.pdf?v=20261228e', 'PDF') + '.'));
+					print(sub('or grab the ' + link('resume.pdf?v=20261228f', 'PDF') + '.'));
 					window.open('/resume', '_blank', 'noopener');
 					break;
 				case 'theme': {
