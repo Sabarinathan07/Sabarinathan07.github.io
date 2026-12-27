@@ -371,6 +371,15 @@
 				gap: 32px;
 			}
 
+			/* Equal-height columns: the shorter one spreads its sections,
+			   so both end on the same line. */
+			.grid-left,
+			.grid-right {
+				display: flex;
+				flex-direction: column;
+				justify-content: space-between;
+			}
+
 			/* Sections */
 			section {
 				margin-bottom: 24px;
@@ -555,17 +564,6 @@
 				margin-top: 4px;
 			}
 
-			/* Earlier internships, one line under Experience */
-			.other-exp {
-				font-size: 0.76rem;
-				color: var(--text-dim);
-				margin-top: 18px;
-			}
-
-			.other-exp strong {
-				color: var(--text);
-			}
-
 			/* Print Specific Styles */
 			@media print {
 				@page {
@@ -645,7 +643,7 @@
 				}
 
 				.grid-left section {
-					margin-bottom: 22px !important;
+					margin-bottom: 16px !important;
 				}
 
 				.grid-right section {
@@ -672,7 +670,7 @@
 				}
 
 				.timeline-item {
-					margin-bottom: 15px !important;
+					margin-bottom: 11px !important;
 				}
 
 				.company-info h3 {
@@ -690,7 +688,7 @@
 				.exp-list li {
 					position: static !important;
 					font-size: 8.8pt !important;
-					margin-bottom: 6px !important;
+					margin-bottom: 5px !important;
 					line-height: 1.4 !important;
 				}
 
@@ -732,7 +730,9 @@
 				}
 
 				.resume-grid section:last-child,
-				.project-item:last-child {
+				.project-item:last-child,
+				.edu-item:last-child,
+				.timeline-item:last-child {
 					margin-bottom: 0 !important;
 				}
 
@@ -765,11 +765,6 @@
 					font-size: 8pt !important;
 				}
 
-				.other-exp {
-					font-size: 7.9pt !important;
-					margin-top: 14px !important;
-				}
-
 				a {
 					color: #000000 !important;
 					text-decoration: none !important;
@@ -779,8 +774,13 @@
 			/* Responsive */
 			@media screen and (max-width: 860px) {
 				.resume-grid {
-					grid-template-columns: 1fr;
+					grid-template-columns: minmax(0, 1fr);
 					gap: 24px;
+				}
+
+				.project-item h3 {
+					flex-wrap: wrap;
+					gap: 0 8px;
 				}
 
 				header {
@@ -837,7 +837,7 @@
 						<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
 					</svg>
 				</button>
-				<a class="btn" href="resume.pdf?v=20261228c" download id="downloadBtn" aria-label="Download PDF">
+				<a class="btn" href="resume.pdf?v=20261228d" download id="downloadBtn" aria-label="Download PDF">
 					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12" /><path d="M7 10l5 5 5-5" /><path d="M4 19h16" /></svg>
 					<span class="btn-text">Download PDF</span>
 				</a>
@@ -964,7 +964,17 @@
 						</div>
 
 						<!-- Prior internships -->
-						<p class="other-exp"><strong>Web internships:</strong> Analysed.in (Dec 22–Mar 23), Suvidha Foundation (Nov–Dec 22)</p>
+						<div class="timeline-item">
+							<div class="timeline-header">
+								<div class="company-info">
+									<h3>Web Internships</h3>
+								</div>
+							</div>
+							<ul class="exp-list">
+								<li><strong>Analysed.in:</strong> fitness goal tracker in PHP and MySQL (Dec 22–Mar 23).</li>
+								<li><strong>Suvidha Foundation:</strong> social impact web projects (Nov–Dec 22).</li>
+							</ul>
+						</div>
 					</section>
 
 					<!-- Education -->
@@ -1046,7 +1056,7 @@
 
 						<div class="project-item">
 							<h3>Zuke <a href="https://zuke.in" target="_blank" rel="noopener">zuke.in ↗</a></h3>
-							<p>Instagram automation and social scheduling, live on web, iOS and Android. Main contributor to its sign-in, billing and messaging services. Node.js, TypeScript, PostgreSQL.</p>
+							<p>Instagram automation and social scheduling, live on web, iOS and Android. Main contributor to its sign-in, billing and messaging services. Node.js, TypeScript.</p>
 						</div>
 
 						<div class="project-item">
@@ -1056,7 +1066,7 @@
 
 						<div class="project-item">
 							<h3>MovieNotify <a href="https://notify.sabari.dev" target="_blank" rel="noopener">notify.sabari.dev ↗</a></h3>
-							<p>Calls you when movie tickets open or seats come back. Go, Next.js, Flutter, PostgreSQL.</p>
+							<p>Calls you when movie tickets open or seats come back. Go, Next.js, Flutter.</p>
 						</div>
 					</section>
 

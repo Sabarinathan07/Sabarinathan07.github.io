@@ -423,7 +423,7 @@
 				}
 				case 'resume':
 					print('opening ' + link('/resume', 'sabari.dev/resume') + '…');
-					print(sub('or grab the ' + link('resume.pdf?v=20261228c', 'PDF') + '.'));
+					print(sub('or grab the ' + link('resume.pdf?v=20261228d', 'PDF') + '.'));
 					window.open('/resume', '_blank', 'noopener');
 					break;
 				case 'theme': {
