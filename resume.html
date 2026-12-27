@@ -625,7 +625,7 @@
 				header {
 					border-bottom: 2px solid var(--border) !important;
 					padding-bottom: 18px !important;
-					margin-bottom: 24px !important;
+					margin-bottom: 18px !important;
 				}
 
 				.header-left h1 {
@@ -655,14 +655,14 @@
 				}
 
 				.grid-right section {
-					margin-bottom: 26px !important;
+					margin-bottom: 16px !important;
 				}
 
 				.section-title {
 					border-bottom: 1.5px solid var(--accent) !important;
 					color: var(--accent) !important;
 					font-weight: 700 !important;
-					margin-bottom: 14px !important;
+					margin-bottom: 10px !important;
 					font-size: 12pt !important;
 				}
 
@@ -694,6 +694,7 @@
 				}
 
 				.exp-list li {
+					position: static !important;
 					font-size: 8.8pt !important;
 					margin-bottom: 7px !important;
 					line-height: 1.4 !important;
@@ -702,7 +703,11 @@
 				.exp-list li::before {
 					color: var(--accent) !important;
 					font-size: 0.55rem !important;
-					top: 2px !important;
+					/* In normal flow, so the PDF's text stays in reading order. */
+					position: static !important;
+					display: inline-block;
+					width: 14px;
+					margin-left: -14px;
 				}
 
 				.skill-group-title {
@@ -713,7 +718,7 @@
 				/* The skills list matches the portfolio exactly (32 chips), so the
 				   right-hand column has to stay compact to keep this on one A4 page. */
 				.skills-container {
-					gap: 10px !important;
+					gap: 8px !important;
 				}
 
 				.skill-tags {
@@ -729,7 +734,7 @@
 				}
 
 				.project-item {
-					margin-bottom: 18px !important;
+					margin-bottom: 10px !important;
 				}
 
 				.project-item h3 {
@@ -742,7 +747,7 @@
 
 				.project-item p {
 					font-size: 8.5pt !important;
-					line-height: 1.4 !important;
+					line-height: 1.32 !important;
 				}
 
 				.edu-item {
@@ -762,7 +767,7 @@
 				}
 
 				.mini-timeline {
-					gap: 14px !important;
+					gap: 8px !important;
 				}
 
 				.mini-item {
@@ -818,38 +823,6 @@
 					padding: 0 16px;
 				}
 			}
-
-			/* One column: reads top to bottom for people and screening software */
-			header { display: block; }
-			header h1 { font-size: 2.1rem; font-weight: 700; letter-spacing: -0.03em; line-height: 1.2; }
-			header .title { font-size: 1.1rem; color: var(--accent); font-weight: 500; margin-bottom: 8px; }
-			.contact-info { flex-direction: row; flex-wrap: wrap; gap: 2px 14px; text-align: left; }
-			.project-item h3 { display: block; }
-			.project-item h3 a { margin-left: 8px; }
-			.skill-line { font-size: 0.88rem; color: var(--text-dim); margin-bottom: 4px; }
-			.skill-line strong { color: var(--text); font-weight: 600; }
-			@media print {
-				@page { size: A4 portrait; margin: 9mm 15mm 7mm; }
-				header { padding-bottom: 8px !important; margin-bottom: 10px !important; }
-				header h1 { font-size: 21pt !important; }
-				header .title { font-size: 11.5pt !important; margin-bottom: 4px; }
-				.contact-info { font-size: 9pt !important; }
-				section { margin-bottom: 9px !important; }
-				.section-title { font-size: 11pt !important; margin-bottom: 6px !important; padding-bottom: 2px !important; }
-				.summary-text, .exp-list li, .project-item p, .skill-line { font-size: 10pt !important; line-height: 1.32 !important; }
-				.summary-text { margin-bottom: 0 !important; }
-				.exp-list li { margin-bottom: 2px !important; }
-				/* Unpositioned bullets keep the PDF's text in reading order for screening software. */
-				.exp-list li { position: static !important; }
-				.exp-list li::before { position: static !important; display: inline-block; width: 14px; margin-left: -14px; }
-				.timeline-item { margin-bottom: 7px !important; }
-				.timeline-header { margin-bottom: 2px !important; }
-				.timeline-header h3, .project-item h3 { font-size: 10.5pt !important; }
-				.timeline-header h4, .timeline-meta { font-size: 9.5pt !important; }
-				.project-item { margin-bottom: 5px !important; }
-				.project-item h3 a { font-size: 9.5pt !important; }
-				.skill-line { margin-bottom: 1px !important; }
-			}
 		</style>
 	</head>
 	<body>
@@ -893,120 +866,253 @@
 
 		<!-- Resume Document -->
 		<main class="resume-container" id="resume">
+			<!-- Header -->
 			<header>
-				<h1>Sabarinathan Ragunathan</h1>
-				<div class="title">Software Development Engineer</div>
+				<div class="header-left">
+					<h1>Sabarinathan Ragunathan</h1>
+					<div class="title">Software Development Engineer</div>
+				</div>
 				<div class="contact-info">
-					<span>Chennai, India</span>
-					<a href="tel:+919444357818">+91 9444357818</a>
-					<a href="mailto:r.sabarinathan02@gmail.com">r.sabarinathan02@gmail.com</a>
-					<a href="https://sabari.dev">sabari.dev</a>
-					<a href="https://github.com/Sabarinathan07">github.com/Sabarinathan07</a>
-					<a href="https://www.linkedin.com/in/Sabarinathan07/">linkedin.com/in/Sabarinathan07</a>
+					<div>📍 Chennai, Tamil Nadu, India</div>
+					<div>
+						📞
+						<a href="tel:+919444357818">+91 9444357818</a>
+					</div>
+					<div>
+						✉️
+						<a href="mailto:r.sabarinathan02@gmail.com">
+							r.sabarinathan02@gmail.com
+						</a>
+					</div>
+					<div>
+						🔗
+						<a
+							href="https://www.linkedin.com/in/Sabarinathan07/"
+							target="_blank">
+							linkedin.com/in/Sabarinathan07
+						</a>
+					</div>
+					<div>
+						💻
+						<a
+							href="https://github.com/Sabarinathan07/"
+							target="_blank">
+							github.com/Sabarinathan07
+						</a>
+					</div>
+					<div>
+						🌐
+						<a
+							href="https://sabari.dev"
+							target="_blank">
+							sabari.dev
+						</a>
+					</div>
 				</div>
 			</header>
 
-			<section>
-				<h2 class="section-title">Summary</h2>
-				<p class="summary-text">Backend engineer with over 2 years of experience building lending systems in Java and Spring Boot, and product backends in TypeScript and Node.js, from API design to production support.</p>
-			</section>
+			<!-- Layout Grid -->
+			<div class="resume-grid">
+				<!-- Left Column: Summary, Experience -->
+				<div class="grid-left">
+					<!-- Summary -->
+					<section>
+						<h2 class="section-title">Professional Summary</h2>
+						<p class="summary-text">
+							Backend engineer with over 2 years of experience
+							building lending systems in Java and Spring Boot, and
+							product backends in TypeScript and Node.js, from API
+							design to production support.
+						</p>
+					</section>
 
-			<section>
-				<h2 class="section-title">Experience</h2>
-				<div class="timeline-item">
-					<div class="timeline-header">
-						<div class="company-info">
-							<h3>Software Development Engineer - I</h3>
-							<h4>M2P Fintech</h4>
-						</div>
-						<div class="timeline-meta">
-							<div class="date">Jul 2025 — Present</div>
-							<div class="loc">Chennai</div>
-						</div>
-					</div>
-					<ul class="exp-list">
-						<li>Migrated the Apache Fineract provider module behind the company's lending application to be database agnostic, so it now supports Oracle DB too.</li>
-						<li>Helped cut database migration (Flyway) time at application startup from 8 minutes to 1 minute.</li>
-						<li>Built CMS features from scratch and extend LOS, LMS, BNPL and Credit Line modules in Spring Boot.</li>
-						<li>Trace high-impact production issues to their root cause and ship permanent fixes.</li>
-						<li>Help hire and mentor interns.</li>
-					</ul>
-				</div>
-				<div class="timeline-item">
-					<div class="timeline-header">
-						<div class="company-info">
-							<h3>Software Development Engineer</h3>
-							<h4>EventHQ</h4>
-						</div>
-						<div class="timeline-meta">
-							<div class="date">Jul 2024 — Jul 2025</div>
-							<div class="loc">Bengaluru</div>
-						</div>
-					</div>
-					<ul class="exp-list">
-						<li>Rebuilt the image pipeline with Sharp and WebP, cutting load times by 50%.</li>
-						<li>Added performance monitoring and load tested with JMeter, stable at 6x projected traffic.</li>
-						<li>Built NestJS backend modules and React and TypeScript features end to end.</li>
-					</ul>
-				</div>
-				<div class="timeline-item">
-					<div class="timeline-header">
-						<div class="company-info">
-							<h3>Engineering Intern</h3>
-							<h4>EventHQ</h4>
-						</div>
-						<div class="timeline-meta">
-							<div class="date">Jan 2024 — Jun 2024</div>
-							<div class="loc">Bengaluru</div>
-						</div>
-					</div>
-					<ul class="exp-list">
-						<li>Built an order management app with NestJS, PostgreSQL and Redis, including auth and rate limiting.</li>
-						<li>Introduced end-to-end integration tests with Jest and built an activity log of user actions.</li>
-					</ul>
-				</div>
-				<p class="skill-line"><strong>Web internships:</strong> Analysed.in (Dec 2022 — Mar 2023), Suvidha Foundation (Nov — Dec 2022)</p>
-			</section>
+					<!-- Work Experience -->
+					<section>
+						<h2 class="section-title">Experience</h2>
 
-			<section>
-				<h2 class="section-title">Projects</h2>
-				<div class="project-item">
-					<h3>Zuke <a href="https://zuke.in" target="_blank" rel="noopener">zuke.in</a></h3>
-					<p>Instagram automation and social scheduling product, live on web, iOS and Android. Main contributor to its sign-in, billing and Instagram messaging services, including card, UPI and bank-mandate payments. TypeScript, Node.js, PostgreSQL, Docker. Private code.</p>
-				</div>
-				<div class="project-item">
-					<h3>Secure </h3>
-					<p>Data loss prevention platform. Built sign-in with SAML, OIDC, passkeys and one-time codes, SCIM user sync, and device management APIs. TypeScript, Node.js, TypeORM. Private code.</p>
-				</div>
-				<div class="project-item">
-					<h3>MovieNotify <a href="https://notify.sabari.dev" target="_blank" rel="noopener">notify.sabari.dev</a></h3>
-					<p>Calls you when movie tickets open or seats come back. Go, Next.js, Flutter, PostgreSQL.</p>
-				</div>
-				<div class="project-item">
-					<h3>ShopManager <a href="https://github.com/Sabarinathan07/ShopManager" target="_blank" rel="noopener">GitHub</a></h3>
-					<p>Shop backend for stock, orders and teams, with JWT auth. NestJS, TypeORM, PostgreSQL, Redis.</p>
-				</div>
-			</section>
+						<!-- M2P -->
+						<div class="timeline-item">
+							<div class="timeline-header">
+								<div class="company-info">
+									<h3>Software Development Engineer - I</h3>
+									<h4>M2P Fintech</h4>
+								</div>
+								<div class="timeline-meta">
+									<div class="date">Jul 2025 — Present</div>
+									<div class="loc">Chennai, TN</div>
+								</div>
+							</div>
+							<ul class="exp-list">
+								<li>Migrated the <strong>Apache Fineract provider module</strong> behind the company's lending application to be <strong>database agnostic</strong>, so it now supports <strong>Oracle DB</strong> too.</li>
+								<li>Helped cut database migration (Flyway) time at application startup from <strong>8 minutes to 1 minute</strong>.</li>
+								<li>Built <strong>CMS features from scratch</strong> and extend <strong>LOS, LMS, BNPL and Credit Line</strong> modules in Spring Boot.</li>
+								<li>Trace high-impact <strong>production issues</strong> to their root cause and ship permanent fixes.</li>
+								<li>Help <strong>hire and mentor interns</strong>.</li>
+							</ul>
+						</div>
 
-			<section>
-				<h2 class="section-title">Skills</h2>
-				<p class="skill-line"><strong>Languages:</strong> Java, TypeScript, JavaScript, Go, Python, SQL, PHP</p>
-				<p class="skill-line"><strong>Backend:</strong> Spring Boot, Node.js, NestJS, Express, REST APIs, microservices, Jest, Gradle</p>
-				<p class="skill-line"><strong>Frontend:</strong> React, Next.js, HTML, CSS, Android</p>
-				<p class="skill-line"><strong>Data and tools:</strong> PostgreSQL, Oracle DB, MySQL, MongoDB, Redis, Firebase, Docker, AWS, Git, JMeter</p>
-			</section>
+						<!-- EventHQ Full Time -->
+						<div class="timeline-item">
+							<div class="timeline-header">
+								<div class="company-info">
+									<h3>Software Development Engineer</h3>
+									<h4>EventHQ</h4>
+								</div>
+								<div class="timeline-meta">
+									<div class="date">Jul 2024 — Jul 2025</div>
+									<div class="loc">Bengaluru, KA</div>
+								</div>
+							</div>
+							<ul class="exp-list">
+								<li>Rebuilt the image pipeline with Sharp and WebP, cutting <strong>load times by 50%</strong>.</li>
+								<li>Added performance monitoring and load tested with JMeter, stable at <strong>6x projected traffic</strong>.</li>
+								<li>Built NestJS backend modules and <strong>React and TypeScript</strong> features end to end.</li>
+							</ul>
+						</div>
 
-			<section>
-				<h2 class="section-title">Education</h2>
-				<div class="timeline-header">
-					<div class="company-info">
-						<h3>B.Tech, Computer Science and Engineering</h3>
-						<h4>SRM Institute of Science and Technology · CGPA 9.21</h4>
-					</div>
-					<div class="timeline-meta"><div class="date">2020 — 2024</div></div>
+						<!-- EventHQ Intern -->
+						<div class="timeline-item">
+							<div class="timeline-header">
+								<div class="company-info">
+									<h3>Engineering Intern</h3>
+									<h4>EventHQ</h4>
+								</div>
+								<div class="timeline-meta">
+									<div class="date">Jan 2024 — Jun 2024</div>
+									<div class="loc">Bengaluru, KA</div>
+								</div>
+							</div>
+							<ul class="exp-list">
+								<li>Built an order management app with <strong>NestJS, PostgreSQL and Redis</strong>, including auth and rate limiting.</li>
+								<li>Introduced end-to-end integration tests with <strong>Jest</strong> and built an activity log of user actions.</li>
+							</ul>
+						</div>
+					</section>
+
+					<!-- Education -->
+					<section>
+						<h2 class="section-title">Education</h2>
+						<div class="edu-item">
+							<h3>B.Tech — CSE</h3>
+							<div class="school">
+								SRM Institute of Science & Technology
+							</div>
+							<div class="details">2020 — 2024 · 9.21 CGPA</div>
+						</div>
+					</section>
 				</div>
-			</section>
 
+				<!-- Right Column: Skills, Education, Projects -->
+				<div class="grid-right">
+					<!-- Skills -->
+					<section>
+						<h2 class="section-title">Skills</h2>
+						<div class="skills-container">
+							<div>
+								<div class="skill-group-title">Languages</div>
+								<div class="skill-tags">
+									<span class="skill-tag">Java</span>
+									<span class="skill-tag">TypeScript</span>
+									<span class="skill-tag">JavaScript</span>
+									<span class="skill-tag">Golang</span>
+									<span class="skill-tag">Python</span>
+									<span class="skill-tag">SQL</span>
+									<span class="skill-tag">PHP</span>
+								</div>
+							</div>
+							<div>
+								<div class="skill-group-title">Backend &amp; Frameworks</div>
+								<div class="skill-tags">
+									<span class="skill-tag">Spring Boot</span>
+									<span class="skill-tag">Node.js</span>
+									<span class="skill-tag">NestJS</span>
+									<span class="skill-tag">Express.js</span>
+									<span class="skill-tag">REST APIs</span>
+									<span class="skill-tag">Microservices</span>
+									<span class="skill-tag">Gradle</span>
+									<span class="skill-tag">Jest</span>
+								</div>
+							</div>
+							<div>
+								<div class="skill-group-title">Frontend</div>
+								<div class="skill-tags">
+									<span class="skill-tag">React</span>
+									<span class="skill-tag">Next.js</span>
+									<span class="skill-tag">HTML5</span>
+									<span class="skill-tag">CSS3</span>
+									<span class="skill-tag">Android</span>
+								</div>
+							</div>
+							<div>
+								<div class="skill-group-title">Databases &amp; Tools</div>
+								<div class="skill-tags">
+									<span class="skill-tag">PostgreSQL</span>
+									<span class="skill-tag">Oracle DB</span>
+									<span class="skill-tag">MySQL</span>
+									<span class="skill-tag">MongoDB</span>
+									<span class="skill-tag">Redis</span>
+									<span class="skill-tag">Firebase</span>
+									<span class="skill-tag">Docker</span>
+									<span class="skill-tag">AWS</span>
+									<span class="skill-tag">Git</span>
+									<span class="skill-tag">Postman</span>
+									<span class="skill-tag">JMeter</span>
+								</div>
+							</div>
+						</div>
+					</section>
+
+					<!-- Projects -->
+					<section>
+						<h2 class="section-title">Projects</h2>
+
+						<div class="project-item">
+							<h3>Zuke <a href="https://zuke.in" target="_blank" rel="noopener">zuke.in ↗</a></h3>
+							<p>Instagram automation and scheduling. Main contributor to its sign-in, billing and messaging services. Node.js, TypeScript.</p>
+						</div>
+
+						<div class="project-item">
+							<h3>Secure</h3>
+							<p>Data loss prevention platform. Built its SAML, OIDC and passkey sign-in, and SCIM user sync. Node.js, TypeScript.</p>
+						</div>
+
+						<div class="project-item">
+							<h3>MovieNotify <a href="https://notify.sabari.dev" target="_blank" rel="noopener">notify.sabari.dev ↗</a></h3>
+							<p>Phone call alerts for movie tickets. Go, Next.js, Flutter, PostgreSQL.</p>
+						</div>
+
+						<div class="project-item">
+							<h3>ShopManager <a href="https://github.com/Sabarinathan07/ShopManager" target="_blank" rel="noopener">GitHub ↗</a></h3>
+							<p>Backend for shop stock, orders and teams. NestJS, PostgreSQL, Redis.</p>
+						</div>
+					</section>
+
+					<!-- Prior Internships -->
+					<section>
+						<h2 class="section-title">Other Experience</h2>
+						<div class="mini-timeline">
+							<div class="mini-item">
+								<div class="mini-item-left">
+									<strong>Analysed.in</strong>
+									<span>Web Intern</span>
+								</div>
+								<div class="mini-item-date">
+									Dec 22 — Mar 23
+								</div>
+							</div>
+							<div class="mini-item">
+								<div class="mini-item-left">
+									<strong>Suvidha Foundation</strong>
+									<span>Web Intern</span>
+								</div>
+								<div class="mini-item-date">
+									Nov 22 — Dec 22
+								</div>
+							</div>
+						</div>
+					</section>
+				</div>
+			</div>
 		</main>
 
 		<script>
