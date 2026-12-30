@@ -160,8 +160,14 @@
 					'Instagram automation and social scheduling. ' +
 						link('https://zuke.in', 'live'),
 				),
-				key('Secure') + sub('security, private code'),
+				key('The Secure Company') + sub('security, private code'),
 				sub('Data loss prevention platform: SAML, OIDC, passkeys, SCIM, devices.'),
+				key('CodeBridge') + sub('full stack'),
+				sub(
+					'MERN developer community: profiles, posts and comments. ' +
+						link('https://codebridge.sabari.dev', 'live') + ' · ' +
+						link(GH + '/CodeBridge', 'source'),
+				),
 				key('MovieNotify') + sub('full stack'),
 				sub(
 					'Telegram and phone-call alerts when tickets open on District and BookMyShow. ' +
@@ -178,12 +184,6 @@
 					'Fully static resume builder: edit, preview, download as PDF. ' +
 						link('https://resume.sabari.dev', 'live') + ' · ' +
 						link(GH + '/resume-static', 'source'),
-				),
-				key('CodeBridge') + sub('full stack'),
-				sub(
-					'MERN developer community: profiles, posts and comments. ' +
-						link('https://codebridge.sabari.dev', 'live') + ' · ' +
-						link(GH + '/CodeBridge', 'source'),
 				),
 				key('KwizzChamp') + sub('web app'),
 				sub(
