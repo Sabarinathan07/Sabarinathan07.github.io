@@ -14,7 +14,7 @@
 			try {
 				var r = document.documentElement;
 				if (localStorage.getItem('theme') === 'light') r.classList.add('light-theme');
-				r.classList.add('accent-' + (localStorage.getItem('accent') || 'blue'));
+				r.classList.add('accent-' + (localStorage.getItem('accent-choice') || 'blue'));
 			} catch (e) {}
 		</script>
 		<link rel="preconnect" href="https://fonts.googleapis.com" />

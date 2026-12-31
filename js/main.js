@@ -20,7 +20,9 @@
 		});
 	}
 
-	/* ---------- Accent palette (terminal `accent` command) ---------- */
+	/* ---------- Accent palette (terminal `accent` command) ----------
+	   Saved only when chosen. The old `accent` key was written on every visit,
+	   which pinned returning visitors to the previous default, so it is ignored. */
 	const ACCENTS = ['blue', 'cyan', 'violet', 'green', 'amber'];
 	function currentAccent() {
 		return ACCENTS.find((n) => html.classList.contains('accent-' + n)) || 'blue';
@@ -29,11 +31,10 @@
 		if (!ACCENTS.includes(name)) return false;
 		ACCENTS.forEach((n) => html.classList.toggle('accent-' + n, n === name));
 		try {
-			localStorage.setItem('accent', name);
+			localStorage.setItem('accent-choice', name);
 		} catch (e) {}
 		return true;
 	}
-	setAccent(currentAccent());
 
 	/* ---------- Mobile menu ---------- */
 	const mobileMenu = document.getElementById('mobileMenu');
